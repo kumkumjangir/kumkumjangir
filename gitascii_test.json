@@ -1,0 +1,98 @@
+{
+  "username": "kumkumjangir",
+  "widgets": [
+    {
+      "widgetId": "welcome-header",
+      "name": "Welcome Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 900,
+        "height": 350
+      },
+      "config": {
+        "accentColor": "#0f0f23",
+        "customTitle": "Kumkum Jangir - Software Developer & AI Enthusiast"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_banner_1787945412338_0"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Technology Stack Widget",
+      "position": {
+        "x": 0,
+        "y": 350
+      },
+      "size": {
+        "width": 900,
+        "height": 200
+      },
+      "config": {
+        "accentColor": "#1db958",
+        "customTitle": "Tech Stack"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_tech_1787945412338_0"
+    },
+    {
+      "widgetId": "social-feeds",
+      "name": "Social Feeds Widget",
+      "position": {
+        "x": 0,
+        "y": 550
+      },
+      "size": {
+        "width": 900,
+        "height": 200
+      },
+      "config": {
+        "accentColor": "#e85d04",
+        "customTitle": "Connect"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_social_1787945412338_0"
+    },
+    {
+      "widgetId": "project-showcase",
+      "name": "Project Showcase Widget",
+      "position": {
+        "x": 0,
+        "y": 750
+      },
+      "size": {
+        "width": 900,
+        "height": 300
+      },
+      "config": {
+        "accentColor": "#6c5ce7",
+        "customTitle": "Featured Projects"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_projects_1787945412338_0"
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#0a0a2e",
+    "textColor": "#e0e0e0",
+    "accentColor": "#e85d04",
+    "borderColor": "#1a1424",
+    "fontFamily": "'Inter', sans-serif",
+    "borderRadius": 8,
+    "padding": 32,
+    "themeMode": "dark",
+    "templateStyle": "modern-dev"
+  },
+  "profileSlug": "kumkumjangir",
+  "templateId": "modern-dev"
+}
